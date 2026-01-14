@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OptiCores - Ultimate PC Optimization for Windows</title>
+    <meta name="description"
+        content="OptiCores is a powerful Windows optimization tool featuring Game Mode, real-time monitoring, memory optimization, and more. Maximize your PC performance.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Prompt:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+        <div class="custom-cursor" id="customCursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+        <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+        <div class="gradient-blob" style="top: 20%; left: -10%;"></div>
+    <div class="gradient-blob" style="bottom: 10%; right: -15%; animation-delay: -10s;"></div>
+
+        <div class="particles" id="particles"></div>
+
+        <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">OptiCores</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#features" data-i18n="nav.features">Features</a>
+                <a href="#how-it-works" data-i18n="nav.howItWorks">How It Works</a>
+                <a href="#stats" data-i18n="nav.performance">Performance</a>
+                <a href="#download" class="nav-cta" data-i18n="nav.download">Download</a>
+                <button class="lang-switch" id="langSwitch" title="Switch Language">
+                    <span class="lang-flag">🇺🇸</span>
+                    <span class="lang-code">EN</span>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+        <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge" data-i18n="hero.badge">🎮 Optimized for Gaming</div>
+            <h1 class="hero-title">
+                <span data-i18n="hero.title1">Unleash Your PC's</span>
+                <span class="gradient-text glitch-text" data-text="Full Potential" data-i18n="hero.title2">Full
+                    Potential</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+                OptiCores is the ultimate Windows optimization tool. Boost gaming performance,
+                clean junk files, manage system resources, and keep your PC running at peak performance.
+            </p>
+            <div class="hero-buttons">
+                <a href="#download" class="btn btn-primary">
+                    <span data-i18n="hero.downloadBtn">Download Free</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                </a>
+                <a href="#features" class="btn btn-secondary">
+                    <span data-i18n="hero.exploreBtn">Explore Features</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label" data-i18n="hero.stat1">Games Optimized</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label" data-i18n="hero.stat2">Optimization Tools</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-i18n="hero.stat3num">Real-time</span>
+                    <span class="stat-label" data-i18n="hero.stat3">Monitoring</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="dashboard-mockup">
+                <div class="mockup-header">
+                    <div class="mockup-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <span class="mockup-title">OptiCores Dashboard</span>
+                </div>
+                <div class="mockup-content">
+                    <div class="mockup-sidebar">
+                        <div class="sidebar-item active">📊 Dashboard</div>
+                        <div class="sidebar-item">⚡ Processes</div>
+                        <div class="sidebar-item">📱 Active</div>
+                        <div class="sidebar-item">📜 Activity</div>
+                        <div class="sidebar-item">🔥 Booster</div>
+                        <div class="sidebar-item">🔧 Tools</div>
+                        <div class="sidebar-item">🌐 Network</div>
+                        <div class="sidebar-item">💾 Storage</div>
+                        <div class="sidebar-item">🧹 Cleaner</div>
+                        <div class="sidebar-item">🎯 Benchmark</div>
+                        <div class="sidebar-item">🎮 Overlay</div>
+                        <div class="sidebar-item">🚀 Optimizer</div>
+                        <div class="sidebar-item">📋 Rules</div>
+                        <div class="sidebar-item">🏁 Startup</div>
+                        <div class="sidebar-item">📈 Insights</div>
+                        <div class="sidebar-item">⚙️ Settings</div>
+                    </div>
+                    <div class="mockup-main">
+                        <div class="metric-card">
+                            <span class="metric-icon">💻</span>
+                            <div class="metric-info">
+                                <span class="metric-label">CPU</span>
+                                <div class="metric-bar">
+                                    <div class="metric-fill" style="width: 45%"></div>
+                                </div>
+                                <span class="metric-value">45%</span>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-icon">🧠</span>
+                            <div class="metric-info">
+                                <span class="metric-label">RAM</span>
+                                <div class="metric-bar">
+                                    <div class="metric-fill" style="width: 62%"></div>
+                                </div>
+                                <span class="metric-value">62%</span>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-icon">🎮</span>
+                            <div class="metric-info">
+                                <span class="metric-label">GPU</span>
+                                <div class="metric-bar">
+                                    <div class="metric-fill gpu" style="width: 38%"></div>
+                                </div>
+                                <span class="metric-value">38%</span>
+                            </div>
+                        </div>
+                        <div class="game-mode-toggle">
+                            <span>🎮 Game Mode</span>
+                            <div class="toggle active"></div>
+                        </div>
+                        <p class="mockup-disclaimer">*This is a prototype graphic. The real app may look different.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="features.badge">Features</span>
+                <h2 class="section-title"><span data-i18n="features.title1">Everything You Need for</span> <span
+                        class="gradient-text" data-i18n="features.title2">Peak Performance</span>
+                </h2>
+                <p class="section-subtitle" data-i18n="features.subtitle">Powerful tools designed to optimize every
+                    aspect of your Windows PC</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">🎮</div>
+                    <h3 data-i18n="features.f1.title">Game Mode</h3>
+                    <p data-i18n="features.f1.desc">Detects when you're gaming and boosts your PC. Stops background
+                        stuff and gives your game more power.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">📊</div>
+                    <h3 data-i18n="features.f2.title">Real-time Monitor</h3>
+                    <p data-i18n="features.f2.desc">Shows your CPU, RAM, and GPU usage live. You can see what's using
+                        your resources.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">⚡</div>
+                    <h3 data-i18n="features.f3.title">Priority Balancer</h3>
+                    <p data-i18n="features.f3.desc">Manages which programs get more CPU power. Keeps background apps
+                        from slowing you down.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">🧹</div>
+                    <h3 data-i18n="features.f4.title">Junk Cleaner</h3>
+                    <p data-i18n="features.f4.desc">Cleans temp files and browser junk to free up disk space.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">🧠</div>
+                    <h3 data-i18n="features.f5.title">Memory Optimizer</h3>
+                    <p data-i18n="features.f5.desc">Frees up RAM when your PC is running slow or using too much memory.
+                    </p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon">🌐</div>
+                    <h3 data-i18n="features.f6.title">Network Optimizer</h3>
+                    <p data-i18n="features.f6.desc">Reduces ping and lag for online games by tweaking network settings.
+                    </p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-icon">📈</div>
+                    <h3 data-i18n="features.f7.title">CPU Benchmark</h3>
+                    <p data-i18n="features.f7.desc">Tests your CPU speed and gives you a score to compare with others.
+                    </p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="feature-icon">🔧</div>
+                    <h3 data-i18n="features.f8.title">Windows Tweaks</h3>
+                    <p data-i18n="features.f8.desc">Disables annoying Windows stuff like sticky keys and Xbox popups.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="how-it-works" id="how-it-works">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="howItWorks.badge">Simple Process</span>
+                <h2 class="section-title"><span data-i18n="howItWorks.title1">How</span> <span
+                        class="gradient-text">OptiCores</span> <span data-i18n="howItWorks.title2">Works</span></h2>
+                <p class="section-subtitle" data-i18n="howItWorks.subtitle">Get your PC optimized in three simple steps
+                </p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3 data-i18n="howItWorks.step1.title">Download & Install</h3>
+                        <p data-i18n="howItWorks.step1.desc">Just download and run it. Easy setup.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3 data-i18n="howItWorks.step2.title">Enable Features</h3>
+                        <p data-i18n="howItWorks.step2.desc">Pick what you want to use like Game Mode or Cleaner.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3 data-i18n="howItWorks.step3.title">Enjoy Performance</h3>
+                        <p data-i18n="howItWorks.step3.desc">It runs in the background and does its thing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="stats" id="stats">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="stats.badge">Performance</span>
+                <h2 class="section-title"><span data-i18n="stats.title1">Real</span> <span class="gradient-text"
+                        data-i18n="stats.title2">Results</span></h2>
+                <p class="section-subtitle" data-i18n="stats.subtitle">See what OptiCores can do for your PC</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🚀</div>
+                    <div class="stat-prefix">Up to</div>
+                    <div class="stat-value" data-target="30">0</div>
+                    <div class="stat-unit">%</div>
+                    <div class="stat-label" data-i18n="stats.fps">FPS Improvement</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">💾</div>
+                    <div class="stat-prefix">Up to</div>
+                    <div class="stat-value" data-target="5">0</div>
+                    <div class="stat-unit">GB+</div>
+                    <div class="stat-label" data-i18n="stats.space">Space Freed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-prefix">Up to</div>
+                    <div class="stat-value" data-target="40">0</div>
+                    <div class="stat-unit">%</div>
+                    <div class="stat-label" data-i18n="stats.boot">Faster Boot</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🧠</div>
+                    <div class="stat-prefix">Up to</div>
+                    <div class="stat-value" data-target="25">0</div>
+                    <div class="stat-unit">%</div>
+                    <div class="stat-label" data-i18n="stats.ram">RAM Optimized</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="how-it-works" id="why-choose">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="comparison.badge">Why OptiCores?</span>
+                <h2 class="section-title"><span data-i18n="comparison.title">Compare With</span> <span
+                        class="gradient-text" data-i18n="comparison.others">Others</span></h2>
+                <p class="section-subtitle" data-i18n="comparison.subtitle">See why OptiCores is different from other
+                    optimization tools</p>
+            </div>
+            <div class="comparison-table">
+                <div class="comparison-header">
+                    <div class="comparison-cell" data-i18n="comparison.feature">Feature</div>
+                    <div class="comparison-cell highlight" data-i18n="comparison.opticores">OptiCores</div>
+                    <div class="comparison-cell" data-i18n="comparison.others">Others</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell" data-i18n="comparison.free">Free to Use</div>
+                    <div class="comparison-cell highlight">✅ Yes</div>
+                    <div class="comparison-cell">❌ Paid</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell" data-i18n="comparison.noAds">No Ads</div>
+                    <div class="comparison-cell highlight">✅ Clean</div>
+                    <div class="comparison-cell">❌ Has Ads</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell" data-i18n="comparison.monitor">Real-time Monitor</div>
+                    <div class="comparison-cell highlight">✅ Yes</div>
+                    <div class="comparison-cell">⚠️ Limited</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell" data-i18n="comparison.gameDetect">Game Detection</div>
+                    <div class="comparison-cell highlight">✅ Auto</div>
+                    <div class="comparison-cell">❌ Manual</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell" data-i18n="comparison.benchmark">CPU Benchmark</div>
+                    <div class="comparison-cell highlight">✅ Built-in</div>
+                    <div class="comparison-cell">❌ No</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell" data-i18n="comparison.safe">Safe & Reversible</div>
+                    <div class="comparison-cell highlight">✅ All changes can be undone</div>
+                    <div class="comparison-cell">⚠️ Some</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="features" id="shortcuts">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="shortcuts.badge">Quick Access</span>
+                <h2 class="section-title"><span data-i18n="shortcuts.title">Keyboard</span> <span
+                        class="gradient-text">Shortcuts</span></h2>
+                <p class="section-subtitle" data-i18n="shortcuts.subtitle">Control OptiCores without touching your mouse
+                </p>
+            </div>
+            <div class="shortcuts-grid">
+                <div class="shortcut-card">
+                    <div class="shortcut-keys">
+                        <span class="key">Ctrl</span>
+                        <span class="key-plus">+</span>
+                        <span class="key">G</span>
+                    </div>
+                    <div class="shortcut-desc" data-i18n="shortcuts.s1">Toggle Game Mode on/off</div>
+                </div>
+                <div class="shortcut-card">
+                    <div class="shortcut-keys">
+                        <span class="key">Ctrl</span>
+                        <span class="key-plus">+</span>
+                        <span class="key">M</span>
+                    </div>
+                    <div class="shortcut-desc" data-i18n="shortcuts.s2">Optimize Memory instantly</div>
+                </div>
+                <div class="shortcut-card">
+                    <div class="shortcut-keys">
+                        <span class="key">Ctrl</span>
+                        <span class="key-plus">+</span>
+                        <span class="key">O</span>
+                    </div>
+                    <div class="shortcut-desc" data-i18n="shortcuts.s3">Show FPS Overlay</div>
+                </div>
+                <div class="shortcut-card">
+                    <div class="shortcut-keys">
+                        <span class="key">F5</span>
+                    </div>
+                    <div class="shortcut-desc" data-i18n="shortcuts.s4">Refresh system stats</div>
+                </div>
+                <div class="shortcut-card">
+                    <div class="shortcut-keys">
+                        <span class="key">Ctrl</span>
+                        <span class="key-plus">+</span>
+                        <span class="key">B</span>
+                    </div>
+                    <div class="shortcut-desc" data-i18n="shortcuts.s5">Run CPU Benchmark</div>
+                </div>
+                <div class="shortcut-card">
+                    <div class="shortcut-keys">
+                        <span class="key">Esc</span>
+                    </div>
+                    <div class="shortcut-desc" data-i18n="shortcuts.s6">Minimize to system tray</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="how-it-works" id="tips">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="tips.badge">Pro Tips</span>
+                <h2 class="section-title"><span data-i18n="tips.title">Get the</span> <span class="gradient-text"
+                        data-i18n="tips.title2">Most</span> <span data-i18n="tips.title3">Out of It</span></h2>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-number">💡</div>
+                    <div class="tip-content">
+                        <h4 data-i18n="tips.t1title">Run as Admin</h4>
+                        <p data-i18n="tips.t1desc">Some features need admin rights to work properly. Right-click and
+                            "Run as administrator".</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">💡</div>
+                    <div class="tip-content">
+                        <h4 data-i18n="tips.t2title">Add to Startup</h4>
+                        <p data-i18n="tips.t2desc">Enable "Start with Windows" in settings so Game Mode is always ready
+                            when you play.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">💡</div>
+                    <div class="tip-content">
+                        <h4 data-i18n="tips.t3title">Use Game Profiles</h4>
+                        <p data-i18n="tips.t3desc">Save different settings for each game. Some games need different
+                            optimizations.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">💡</div>
+                    <div class="tip-content">
+                        <h4 data-i18n="tips.t4title">Clean Weekly</h4>
+                        <p data-i18n="tips.t4desc">Run the Junk Cleaner once a week to keep your PC fast and free up
+                            space.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="trailer" id="demo">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="demo.badge">Preview</span>
+                <h2 class="section-title"><span data-i18n="demo.title1">Watch</span> <span class="gradient-text"
+                        data-i18n="demo.title2">Demo</span></h2>
+                <p class="section-subtitle" data-i18n="demo.subtitle">See OptiCores in action</p>
+            </div>
+            <div class="trailer-container">
+                <div class="video-wrapper">
+                                        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="OptiCores Demo" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="video-caption" data-i18n="demo.caption">OptiCores demonstration video</p>
+            </div>
+        </div>
+    </section>
+
+        <section class="download" id="download">
+        <div class="section-container">
+            <div class="download-card">
+                <div class="download-content">
+                    <h2><span data-i18n="download.title1">Ready to</span> <span class="gradient-text"
+                            data-i18n="download.title2">Optimize</span> <span data-i18n="download.title3">Your
+                            PC?</span></h2>
+                    <p data-i18n="download.desc">Download OptiCores now and experience the difference. Free, no ads, no
+                        bloatware.</p>
+                    <div class="download-buttons">
+                        <a href="#" class="btn btn-primary btn-large">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801" />
+                            </svg>
+                            <span data-i18n="download.btn">Download for Windows</span>
+                        </a>
+                    </div>
+                    <div class="system-requirements">
+                        <h4 data-i18n="download.sysReq">System Requirements</h4>
+                        <ul>
+                            <li data-i18n="download.req1">Windows 10 / 11 (64-bit)</li>
+                            <li data-i18n="download.req2">4 GB RAM minimum</li>
+                            <li data-i18n="download.req3">50 MB disk space</li>
+                            <li data-i18n="download.req4">Administrator privileges</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="download-visual">
+                    <div class="download-icon">⚡</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">OptiCores</span>
+            </div>
+            <p class="footer-tagline" data-i18n="footer.tagline">Your PC optimization companion</p>
+            <div class="footer-links">
+                <a href="#features" data-i18n="nav.features">Features</a>
+                <a href="#how-it-works" data-i18n="nav.howItWorks">How It Works</a>
+                <a href="#download" data-i18n="nav.download">Download</a>
+            </div>
+            <p class="footer-project">A project for 01204499 Computer Engineering Project<br>Kasetsart University</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
